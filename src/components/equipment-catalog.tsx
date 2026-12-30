@@ -56,7 +56,7 @@ function Gallery({ pictures }: { pictures: Photo[] }) {
         }
         start.current = null;
       }}>
-      <img src={imageUrl(current)} width={current.width} height={current.height} alt={current.alt} />
+      <GalleryImage key={current.name} photo={current} />
       <span>{expanded ? "Reducir" : "Ampliar"} <span aria-hidden="true">{expanded ? "−" : "+"}</span></span>
     </button>
     <div className={styles.galleryControls}>
@@ -66,6 +66,18 @@ function Gallery({ pictures }: { pictures: Photo[] }) {
     </div>
     <p className={styles.caption}>{current.alt}</p>
   </div>;
+}
+
+function GalleryImage({ photo }: { photo: Photo }) {
+  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  return <>
+    {status !== "ready" && <span className={styles.loading} role="status">
+      {status === "loading" ? "Cargando foto…" : "No se pudo cargar la foto."}
+    </span>}
+    <img src={imageUrl(photo)} width={photo.width} height={photo.height} alt={photo.alt}
+      style={{ visibility: status === "ready" ? "visible" : "hidden" }}
+      onLoad={() => setStatus("ready")} onError={() => setStatus("error")} />
+  </>;
 }
 
 function EquipmentSheet({ item, close }: { item: Equipment; close: () => void }) {
@@ -164,10 +176,13 @@ export function EquipmentCatalog() {
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
           <input ref={search} type="search" aria-label="Buscar por equipo, modelo o número" placeholder="Equipo, modelo o número" value={query} onChange={e => setQuery(e.target.value)} />
         </label>
-        <select aria-label="Filtrar por categoría" value={category} onChange={e => setCategory(e.target.value)}>
-          <option value="">Todas las categorías</option>
-          {categories.map(c => <option key={c}>{c}</option>)}
-        </select>
+        <div className={styles.category}>
+          <span aria-hidden="true">{category || "Todas las categorías"}</span>
+          <select aria-label="Filtrar por categoría" value={category} onChange={e => setCategory(e.target.value)}>
+            <option value="">Todas las categorías</option>
+            {categories.map(c => <option key={c}>{c}</option>)}
+          </select>
+        </div>
         <div className={styles.results}>
           <span role="status">{filtered ? visible.length + " de " : ""}{equipment.length} equipos</span>
           {filtered ? <button type="button" onClick={reset}>Limpiar filtros</button> :
