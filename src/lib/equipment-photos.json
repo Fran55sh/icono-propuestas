@@ -1,0 +1,257 @@
+{
+  "1": [
+    {
+      "name": "1-2-01",
+      "alt": "Conjunto OMICRON CPC 100 y CP TD1 montado en carro",
+      "width": 800,
+      "height": 600,
+      "thumb": true
+    },
+    {
+      "name": "1-2-03",
+      "alt": "CPC 100 con valijas, pinzas y cables de ensayo",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "1-2-02",
+      "alt": "Equipo de inyección primaria con el módulo y los cables conectados",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "1-2-05",
+      "alt": "Ensayo en campo con el conjunto CPC 100 y CP TD1",
+      "width": 800,
+      "height": 600,
+      "thumb": true
+    }
+  ],
+  "2": [
+    {
+      "name": "1-2-04",
+      "alt": "Vista lateral del CP TD1 instalado bajo el CPC 100",
+      "width": 380,
+      "height": 610,
+      "thumb": true
+    },
+    {
+      "name": "1-2-01",
+      "alt": "Conjunto OMICRON CPC 100 y CP TD1 montado en carro",
+      "width": 800,
+      "height": 600,
+      "thumb": true
+    },
+    {
+      "name": "1-2-05",
+      "alt": "Ensayo en campo con el conjunto CPC 100 y CP TD1",
+      "width": 800,
+      "height": 600,
+      "thumb": true
+    },
+    {
+      "name": "1-2-02",
+      "alt": "Equipo de inyección primaria con el módulo y los cables conectados",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    }
+  ],
+  "7": [
+    {
+      "name": "7-01",
+      "alt": "Detector de descargas parciales con sus accesorios de medición",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "7-03",
+      "alt": "Detalle de las entradas y la pantalla del ICMcompact",
+      "width": 1520,
+      "height": 1140,
+      "thumb": true
+    }
+  ],
+  "9": [
+    {
+      "name": "9-02",
+      "alt": "Unidad de alta tensión de la fuente VLF de 54 kV",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "9-01",
+      "alt": "Vista superior de la unidad de alta tensión VLF",
+      "width": 731,
+      "height": 1300,
+      "thumb": true
+    }
+  ],
+  "11": [
+    {
+      "name": "11-34",
+      "alt": "Analizador Megger FRAX-101 con sus terminales de medición",
+      "width": 1080,
+      "height": 721,
+      "thumb": true
+    },
+    {
+      "name": "11-01",
+      "alt": "Valija de transporte, cables y accesorios del FRAX-101",
+      "width": 975,
+      "height": 1300,
+      "thumb": true
+    },
+    {
+      "name": "11-10",
+      "alt": "Analizador FRAX-101 y fuente de alimentación",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-18",
+      "alt": "Montaje para el ensayo de respuesta en frecuencia",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-19",
+      "alt": "Conexión del analizador al transformador de ensayo",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-23",
+      "alt": "Panel de conexiones del FRAX-101 durante el ensayo",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-21",
+      "alt": "Detalle de una conexión de ensayo sobre un aislador",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-06",
+      "alt": "Cables de ensayo y puesta a tierra del analizador",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "11-26",
+      "alt": "Curvas de respuesta en frecuencia registradas durante el ensayo",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    }
+  ],
+  "12": [
+    {
+      "name": "12-01",
+      "alt": "Valija OMICRON CMC-356 abierta con sus cables de ensayo",
+      "width": 975,
+      "height": 1300,
+      "thumb": true
+    },
+    {
+      "name": "12-03",
+      "alt": "Vista del panel de conexiones de la unidad trifásica",
+      "width": 975,
+      "height": 1300,
+      "thumb": true
+    }
+  ],
+  "22": [
+    {
+      "name": "22-01",
+      "alt": "Panel frontal del micro-ohmímetro MEGABRAS MPK-204e",
+      "width": 1520,
+      "height": 1140,
+      "thumb": true
+    }
+  ],
+  "23": [
+    {
+      "name": "23-02",
+      "alt": "Pantalla y conexiones del analizador de bobinados ELECTROM",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "23-04",
+      "alt": "Equipo ELECTROM con cables de ensayo conectados",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "23-03",
+      "alt": "Registro de formas de onda en la pantalla del analizador",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    }
+  ],
+  "26": [
+    {
+      "name": "26-01",
+      "alt": "Medidores Holaday y sondas en su valija de transporte",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    },
+    {
+      "name": "26-03",
+      "alt": "Vista lateral de las sondas y los medidores Holaday",
+      "width": 1472,
+      "height": 1104,
+      "thumb": true
+    }
+  ],
+  "27": [
+    {
+      "name": "27-01",
+      "alt": "Gaussímetro analógico con sonda de efecto Hall",
+      "width": 220,
+      "height": 242,
+      "thumb": false
+    }
+  ],
+  "28": [
+    {
+      "name": "28-01",
+      "alt": "Medidor de campo magnético EMF-828 y sonda de tres ejes",
+      "width": 500,
+      "height": 704,
+      "thumb": true
+    }
+  ],
+  "34": [
+    {
+      "name": "34-01",
+      "alt": "Panel y visor del megóhmetro Megger BM25",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    },
+    {
+      "name": "34-02",
+      "alt": "Megóhmetro BM25 con valija y cables de medición",
+      "width": 1520,
+      "height": 855,
+      "thumb": true
+    }
+  ]
+}

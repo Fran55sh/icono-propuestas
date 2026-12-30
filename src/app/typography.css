@@ -55,7 +55,7 @@ p, address, .service-short, .service-expanded, .d-service-content ul, .d-directo
   text-transform: none;
   letter-spacing: normal;
 }
-.service-title, .d-equipment-card h3, .d-related-grid h3, .proposal-card h2 {
+.service-title, .d-related-grid h3, .proposal-card h2 {
   font-size: var(--type-h4);
   font-weight: var(--type-semibold);
   line-height: 1.25;

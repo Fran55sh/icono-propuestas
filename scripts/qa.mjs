@@ -1,6 +1,6 @@
 // HTTP/content smoke check. Visual verification is recorded separately in qa/.
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 const base = process.env.QA_BASE_URL || 'http://127.0.0.1:3100';
 const results = [];
 const routes = ['/', '/propuesta-a', '/propuesta-b', '/propuesta-c', '/propuesta-d'];
@@ -45,9 +45,22 @@ for (const [slug, title] of serviceRoutes) {
   assert.ok(html.includes('id="contacto"'), `${route}: contact missing`);
   assert.ok(html.includes('href="/propuesta-d/nosotros"'), `${route}: header must navigate home`);
   if (slug === 'nuestro-equipamiento') {
-    assert.equal((html.match(/class="d-equipment-card"/g) || []).length, 5, 'Exactly five products required');
-    for (const name of ['Sansion SXVLF-80/0.5', 'Descargador de baterías Amperis', 'Fluke 80T-IR', 'Medidor de bajas resistencias', 'Keysight U1733C']) assert.ok(html.includes(name), `Missing product: ${name}`);
-    assert.ok(html.includes('El resto de los productos se va a cargar en producción.'), 'Production catalog note missing');
+    const items = JSON.parse(await readFile('src/lib/equipment.json', 'utf8'));
+    const photos = JSON.parse(await readFile('src/lib/equipment-photos.json', 'utf8'));
+    assert.equal(new Set(items.map(item => item.id)).size, 61, 'Expected 61 unique inventory numbers');
+    assert.equal(Object.keys(photos).length, 12, 'Expected 12 illustrated entries');
+    for (const item of items) {
+      assert.ok(html.includes(item.model), `Missing model: ${item.model}`);
+      for (const photo of photos[item.id] ?? []) {
+        assert.ok(photo.name.split('-').slice(0, -1).includes(String(item.id)), `Wrong group: ${photo.name}`);
+        for (const suffix of photo.thumb ? ['', '-sm'] : ['']) {
+          const url = base + '/images/equipos/' + photo.name + suffix + '.webp';
+          const asset = await fetch(url, { method: 'HEAD' });
+          assert.ok(asset.ok && asset.headers.get('content-type')?.startsWith('image/webp'), url);
+        }
+      }
+    }
+    assert.ok(!html.includes('El resto de los productos se va a cargar'), 'Remove the demo catalog note');
   }
   results.push({ route, status: response.status, h1: 1, content: 'pass' });
 }

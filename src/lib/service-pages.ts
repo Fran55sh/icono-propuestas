@@ -1,8 +1,7 @@
 import { services } from "./content";
 
 type ServiceSection = { title: string; items: string[] };
-type Equipment = { name: string; description: string; image: string; specs: string[] };
-type ServicePage = { id: string; slug: string; title: string; image: string; intro: string; source: string; sections: ServiceSection[]; equipment?: Equipment[] };
+type ServicePage = { id: string; slug: string; title: string; image: string; intro: string; source: string; sections: ServiceSection[] };
 
 // Content summarized from the official source linked on each page.
 export const servicePages: ServicePage[] = [
@@ -40,16 +39,8 @@ export const servicePages: ServicePage[] = [
   },
   {
     id: "04", slug: "nuestro-equipamiento", title: "Nuestro equipamiento", image: "banner-menu4.jpg",
-    intro: "Instrumentación para ensayos y diagnóstico eléctrico. Conocé los primeros cinco equipos de nuestro catálogo.",
+    intro: "Instrumentos y sistemas de medición para ensayos eléctricos y diagnóstico en campo.",
     source: "https://iconosrl.com.ar/equipamento/", sections: [],
-    equipment: [
-      { name: "Sansion SXVLF-80/0.5", description: "Ensayos de cables, transformadores, motores y otros equipos eléctricos.", image: "https://i2.wp.com/iconosrl.com.ar/wp-content/uploads/2020/09/Sansion_.jpg?w=400&ssl=1", specs: ["Tensión máxima: 80 kV.", "Frecuencias: 0,1 / 0,05 / 0,02 Hz.", "Carga: 0,5 / 1,0 / 2,5 μF, respectivamente."] },
-      { name: "Descargador de baterías Amperis", description: "Analizador automático de eficiencia de baterías industriales.", image: "https://i2.wp.com/iconosrl.com.ar/wp-content/uploads/2020/09/Descargador_.jpg?w=400&ssl=1", specs: ["Protección de polaridad y antiarco.", "Autocomprobación al encendido y registrador integrado."] },
-      { name: "Fluke 80T-IR", description: "Medición infrarroja de temperatura sin contacto.", image: "https://i0.wp.com/iconosrl.com.ar/wp-content/uploads/2020/09/Medidor-infrarrojo.jpg?w=400&ssl=1", specs: ["Compatible con multímetros de 10 MΩ de entrada y medición de mV CC."] },
-      // The source repeats the previous heading; its description identifies a low-resistance meter, without a reliable model.
-      { name: "Medidor de bajas resistencias", description: "Medición de contactos en interruptores, barras, transformadores y motores.", image: "https://i1.wp.com/iconosrl.com.ar/wp-content/uploads/2020/09/Medidor-infrarrojo-de-temperatura.jpg?w=400&ssl=1", specs: ["Corrientes de prueba: 1 mA a 200 A.", "Resolución: 0,1 μΩ."] },
-      { name: "Keysight U1733C", description: "Instrumento portátil para medición de capacidad e inductancia.", image: "https://i0.wp.com/iconosrl.com.ar/wp-content/uploads/2020/09/Keysight_.jpg?w=400&ssl=1", specs: ["20.000 cuentas; precisión de 0,2 %.", "Frecuencias: 100 Hz, 120 Hz, 1 kHz, 10 kHz y 100 kHz."] },
-    ],
   },
   {
     id: "05", slug: "otros-servicios", title: "Otros servicios", image: "banner-menu5jpg.webp",

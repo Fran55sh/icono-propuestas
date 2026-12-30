@@ -1,0 +1,1658 @@
+[
+  {
+    "id": 1,
+    "model": "OMICRON CPC 100",
+    "kind": "Equipo de ensayos primarios",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un sistema portátil y multifuncional de inyección primaria, en CA y CC, para el ensayo de transformadores de potencia, transformadores de medida, interruptores, máquinas rotativas, líneas y sistemas de puesta a tierra. Permite medir la relación de transformación y el grupo de conexión, la resistencia de devanados y de contactos, la reactancia de dispersión, la curva de saturación y la carga de transformadores de corriente, la resistencia de puesta a tierra y la resistividad del suelo, y realizar ensayos dinámicos de cambiadores de tomas bajo carga y de protecciones por inyección primaria. Sus prestaciones se amplían con accesorios como el CP TD1, que agrega la medición de tangente delta y capacidad, y el CP CU1, que permite medir impedancia de líneas, tensiones de paso y contacto en sistemas de puesta a tierra y acoplamientos mutuos entre líneas, entre otros.",
+    "specs": [
+      {
+        "title": "Salidas de corriente",
+        "values": [
+          "Hasta 800 A CA (15Hz-400Hz)",
+          "Hasta 400 A CC",
+          "Salidas auxiliares de 6 A CA/CC y 3 A CA (15Hz-400Hz)."
+        ]
+      },
+      {
+        "title": "Salidas de tensión",
+        "values": [
+          "Hasta 2 kV CA (15Hz-400Hz)"
+        ]
+      },
+      {
+        "title": "Entradas de medición",
+        "values": [
+          "Corriente: 10 A CA/CC.",
+          "Tensión: V1 de 300 V CA, V2 de 3 V CA y 10 V CC.",
+          "Entrada binaria de hasta 300 V CC.",
+          "Precisión típica de alrededor de 0,05 %."
+        ]
+      },
+      {
+        "title": "Óhmetro",
+        "values": [
+          "Mide de 0,5 µΩ a 20 kΩ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "model": "OMICRON CP TD1",
+    "kind": "Módulo de tangente delta",
+    "category": "Ensayos primarios y transformadores",
+    "description": "En conjunto con el equipo Omicron CPC 100 permite la medición de tangente delta (factor de disipación), capacidad y corriente de excitación, para evaluar el estado de la aislación de transformadores, bushings, cables, máquinas rotativas, entre otros.",
+    "specs": [
+      {
+        "title": "Salida de tensión",
+        "values": [
+          "De 0 a 12 kV CA, con frecuencia de 15 a 400 Hz."
+        ]
+      },
+      {
+        "title": "Magnitudes medidas",
+        "values": [
+          "Capacitancia Cp: de 1 pF a 3 µF.",
+          "Tan δ (factor de disipación): de 0 a 10 %.",
+          "Factor de potencia cos φ.",
+          "Potencias activa, reactiva y aparente.",
+          "Impedancia.",
+          "Corriente de excitación de transformadores."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "model": "OMICRON CP CU1",
+    "kind": "Módulo de impedancia de líneas y puesta a tierra",
+    "category": "Ensayos primarios y transformadores",
+    "description": "En conjunto con el equipo Omicron CPC100 permite la medición de impedancias de línea, acoplamiento mutuo entre líneas paralelas, impedancia de tierra, tensiones de paso y de contacto.",
+    "specs": [
+      {
+        "title": "Rangos de salida",
+        "values": [
+          "10 A con 500 V.",
+          "20 A con 250 V.",
+          "50 A con 100 V.",
+          "100 A con 50 V."
+        ]
+      },
+      {
+        "title": "Datos técnicos",
+        "values": [
+          "Transformadores de medida internos de clase 0,1.",
+          "Potencia del sistema: 5000 VA.",
+          "Precisión típica de alrededor de 0,3 %."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "model": "OMICRON CP CR500",
+    "kind": "Reactor de compensación",
+    "category": "Ensayos primarios y transformadores",
+    "description": "En conjunto con los equipos Omicron CPC 100 y CP TD1 permite realizar ensayos de tangente delta y capacidad sobre objetos de alta capacidad, como bobinados de motores y generadores, y cables de media tensión. Se conecta en paralelo con el objeto bajo ensayo y compensa su corriente capacitiva.",
+    "specs": [
+      {
+        "title": "Compensación (bobinas de 40 H y 80 H)",
+        "values": [
+          "Hasta 0,38 µF a 50 Hz y 12 kV.",
+          "Ampliable con más unidades en paralelo."
+        ]
+      },
+      {
+        "title": "Régimen de trabajo",
+        "values": [
+          "Servicio continuo hasta 0,3 A; con corrientes mayores, servicio intermitente."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "model": "CONIMED",
+    "kind": "Reactores de compensación",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un juego de tres reactores de compensación de 12 kV, de 20 H, 40 H y 80 H, que se conectan en paralelo con el objeto bajo ensayo para compensar su corriente capacitiva en los ensayos de tangente delta y descargas parciales. Permiten ensayar objetos de alta capacidad, como bobinados de motores y generadores de gran potencia y cables de media tensión, cuya corriente de carga supera la capacidad de la fuente de ensayo. Combinando los reactores en paralelo se obtienen siete escalones de compensación, de 0,13 a 0,89 µF a 50 Hz.",
+    "specs": [
+      {
+        "title": "Reactores",
+        "values": [
+          "Tensión nominal: 12 kV.",
+          "Inductancias: 20 H, 40 H y 80 H."
+        ]
+      },
+      {
+        "title": "Compensación a 50 Hz",
+        "values": [
+          "80 H: 0,13 µF.",
+          "40 H: 0,25 µF.",
+          "20 H: 0,51 µF.",
+          "Los tres en paralelo (11,4 H): hasta 0,89 µF.",
+          "7 escalones de compensación combinando los reactores en paralelo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "model": "Tettex 2816/5284",
+    "kind": "Medidor de capacidad y tangente delta",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un sistema de medición de capacidad y tangente delta para el diagnóstico en campo de la aislación de máquinas rotativas, transformadores, bushings, cables e interruptores. Está compuesto por el puente de medición 2816 y la fuente de ensayo 5284, que provee una tensión ajustable de hasta 12 kV CA. El ensayo de tangente delta es una de las herramientas de diagnóstico no destructivas más eficaces para evaluar la condición de la aislación, ya que detecta humedad, contaminación y envejecimiento. Permite realizar los ensayos UST, GST y GSTg sin cambiar las conexiones.",
+    "specs": [
+      {
+        "title": "Salida de tensión",
+        "values": [
+          "Tensión: de 0,2 a 12 kV CA, 50 Hz, con ajuste continuo.",
+          "Corriente: 100 mA continuos; 200 mA durante 2 h (ciclo del 50 %).",
+          "Capacidad máxima ensayable a 12 kV: 26 nF continuos (53 nF con 200 mA)."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Tangente delta: de 0 a 9,99, con precisión de ±(1 % de la lectura + 0,0001).",
+          "Capacidad: resolución de 0,01 pF, con precisión de ±(0,05 % + 1 dígito).",
+          "Factor de potencia, corriente de magnetización, potencia aparente y reactiva."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "model": "Power Diagnostix ICMcompact",
+    "kind": "Detector de descargas parciales",
+    "category": "Aislación y cables",
+    "description": "Es un detector de descargas parciales autónomo que permite evaluar el estado de la aislación de máquinas rotativas, transformadores, cables, bushings, entre otros, midiendo las descargas parciales que se producen en su interior al ser sometidos a la tensión de ensayo. Sus patrones de DP resueltos en fase, de alta resolución, permiten caracterizar el tipo de defecto.",
+    "specs": [
+      {
+        "title": "Entrada de medición",
+        "values": [
+          "Sensibilidad: menor a 200 µV.",
+          "Filtros de banda: corte inferior de 40, 80 o 100 kHz y superior de 250, 600 u 800 kHz."
+        ]
+      },
+      {
+        "title": "Entrada de sincronismo",
+        "values": [
+          "Con la red o señal externa, de 10 Hz a 410 Hz."
+        ]
+      },
+      {
+        "title": "Medición y visualización",
+        "values": [
+          "Carga aparente en pC/nC según IEC 60270.",
+          "Patrones de DP resueltos en fase (PRPD)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "model": "CONIMED",
+    "kind": "Capacitor de acoplamiento para medición de descargas parciales",
+    "category": "Aislación y cables",
+    "description": "Es un capacitor de acoplamiento para la medición de descargas parciales en máquinas rotativas, transformadores y otros equipos, según el método convencional de IEC 60270. Se conecta en paralelo con el objeto bajo ensayo, energizado con una fuente externa como el sistema Tettex 2816/5284, y transfiere los pulsos de descargas parciales a su impedancia de medición incorporada. Su salida de baja tensión permite registrar y analizar los pulsos con un osciloscopio.",
+    "specs": [
+      {
+        "title": "Capacitor de acoplamiento",
+        "values": [
+          "Capacidad: 10 nF.",
+          "Tensión máxima: 16 kV."
+        ]
+      },
+      {
+        "title": "Impedancia de medición (cuadripolo)",
+        "values": [
+          "Incorporada en la base del capacitor.",
+          "Filtro pasabanda: de 10 a 60 kHz.",
+          "Salida DP para osciloscopio o detector de descargas parciales."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "model": "Kilovolt KPG 54 kV",
+    "kind": "Fuente VLF para ensayo de cables",
+    "category": "Aislación y cables",
+    "description": "Es una fuente portátil VLF para ensayos de tensión soportada en cables de media tensión nuevos o en servicio, según IEC 60502-2, CENELEC HD 620 y 621 y DIN VDE 0276-620/621. Permite ensayar cables con aislación extruida (XLPE, PE, EPR) y de papel impregnado (PILC), y realizar ensayos de cubierta en DC.",
+    "specs": [
+      {
+        "title": "Salida de tensión",
+        "values": [
+          "DC: de 0 a ±62 kV."
+        ]
+      },
+      {
+        "title": "Carga máxima (VLF a 0,1 Hz)",
+        "values": [
+          "4,4 µF a 18 kV rms.",
+          "2,4 µF a 36 kV rms."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Tensión: de -70 a 70 kV, precisión ±1 %.",
+          "Corriente de fuga: rangos de 100 µA, 1 mA y 10 mA."
+        ]
+      },
+      {
+        "title": "Protecciones",
+        "values": [
+          "Detección de ruptura e instante de falla.",
+          "Disparo por sobrecorriente en DC: 10 mA.",
+          "Descarga automática integrada de hasta 12500 J."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "model": "Sansion SXVLF-80/1.1",
+    "kind": "Fuente VLF",
+    "category": "Aislación y cables",
+    "description": "Es una fuente VLF de onda senoidal para ensayos de tensión soportada en corriente alterna de muy baja frecuencia, como alternativa al ensayo a frecuencia industrial, sobre cables de media tensión y bobinados de motores y generadores de gran potencia. Su alta capacidad de carga, de hasta 1,1 µF a 0,1 Hz y 5,5 µF a 0,02 Hz, permite ensayar tramos de cable extensos y máquinas de gran capacidad. Está formada por una unidad de control y dos elevadores de 30 kV y 50 kV, que pueden usarse por separado o en serie según la tensión requerida.",
+    "specs": [
+      {
+        "title": "Salida de tensión",
+        "values": [
+          "Hasta 80 kV pico (56,6 kV rms), onda senoidal.",
+          "Frecuencias: 0,1 Hz, 0,05 Hz y 0,02 Hz.",
+          "Elevadores de 30 kV y 50 kV, utilizables por separado o en serie."
+        ]
+      },
+      {
+        "title": "Carga máxima",
+        "values": [
+          "1,1 µF a 0,1 Hz.",
+          "2,2 µF a 0,05 Hz.",
+          "5,5 µF a 0,02 Hz."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Tensión, corriente y forma de onda medidas del lado de salida.",
+          "Precisión: 3 %."
+        ]
+      },
+      {
+        "title": "Protecciones",
+        "values": [
+          "Disparo por sobretensión y sobrecorriente en menos de 20 ms.",
+          "Descarga automática al finalizar el ensayo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "model": "Megger FRAX-101",
+    "kind": "Analizador de respuesta en frecuencia (SFRA)",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un analizador de respuesta en frecuencia por barrido (SFRA) que permite evaluar la integridad mecánica y eléctrica de transformadores de potencia, comparando su respuesta con una medición de referencia. Detecta deformaciones y desplazamientos de bobinados, espiras en cortocircuito y bobinados abiertos, colapso parcial de bobinados, movimientos del núcleo, puestas a tierra del núcleo defectuosas y aflojamiento de las estructuras de sujeción, por ejemplo luego de un transporte o de un cortocircuito.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Rango de frecuencia: de 0,1 Hz a 25 MHz, seleccionable.",
+          "Rango dinámico: mayor a 150 dB.",
+          "Ruido interno: menor a -140 dB.",
+          "Exactitud: ±0,1 dB hasta -40 dB y ±0,5 dB hasta -100 dB.",
+          "Puntos por barrido: hasta 32000."
+        ]
+      },
+      {
+        "title": "Salida y entradas",
+        "values": [
+          "Salida: de 0,2 a 24 V pico a pico, 50 Ω.",
+          "Entradas: 2 canales simultáneos."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "model": "OMICRON CMC-356",
+    "kind": "Valija trifásica de protecciones",
+    "category": "Protecciones e interruptores",
+    "description": "Es un equipo universal de inyección secundaria para el ensayo y puesta en servicio de relés de protección de todas las generaciones: electromecánicos de alto consumo, estáticos, numéricos e IED según IEC 61850 (GOOSE y Sampled Values). Permite ensayar esquemas de protección completos, realizar pruebas de extremo a extremo sincronizadas por GPS o IRIG-B, simular fallas transitorias, oscilaciones de potencia y saturación de TC, y reproducir registros COMTRADE. También se utiliza para el ensayo de medidores de energía, transductores y analizadores de calidad de energía, y en la puesta en servicio de subestaciones para verificar el cableado, la polaridad de transformadores de corriente y tensión y las indicaciones SCADA.",
+    "specs": [
+      {
+        "title": "Salidas de corriente",
+        "values": [
+          "6 × 32 A.",
+          "3 × 64 A.",
+          "1 × 128 A."
+        ]
+      },
+      {
+        "title": "Salidas de tensión",
+        "values": [
+          "4 × 300 V.",
+          "1 × 600 V."
+        ]
+      },
+      {
+        "title": "Entradas y salidas binarias",
+        "values": [
+          "10 entradas binarias.",
+          "4 salidas de relé y 4 salidas de transistor."
+        ]
+      },
+      {
+        "title": "Entradas analógicas",
+        "values": [
+          "10 entradas AC+DC: rangos de 100 mV a 600 V, de DC a 10 kHz.",
+          "Entradas DC: 0 a ±10 V y 0 a ±20 mA.",
+          "Funcionan como registrador de transitorios, multímetro y analizador de armónicos."
+        ]
+      },
+      {
+        "title": "Comunicaciones",
+        "values": [
+          "Interfaz de red para ensayos en entornos IEC 61850 (GOOSE y Sampled Values)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "model": "ISA DRTS",
+    "kind": "Valija trifásica de protecciones",
+    "category": "Protecciones e interruptores",
+    "description": "Es una valija trifásica de inyección secundaria de tensión y corriente, operada desde PC, para el ensayo y puesta en servicio de relés de protección y sistemas de medición. Permite ensayar relés de distancia (21), sincronismo (25), potencia inversa (32), mínima y máxima tensión (27/59), sobrecorriente de fase y tierra (50/51), direccionales de sobrecorriente (67), frecuencia (81) y diferenciales (87), entre otros. Permite simular fallas con formas de onda especiales, como saturación de TC o contenido de armónicos, y reproducir fallas registradas en formato COMTRADE. Sus prestaciones se amplían con el amplificador de corriente AMI150.",
+    "specs": [
+      {
+        "title": "Salidas de corriente",
+        "values": [
+          "3 × 12,5 A o 1 × 25 A."
+        ]
+      },
+      {
+        "title": "Salidas de tensión",
+        "values": [
+          "3 × 125 V."
+        ]
+      },
+      {
+        "title": "Entradas y salidas binarias",
+        "values": [
+          "8 entradas de disparo.",
+          "4 salidas auxiliares.",
+          "2 entradas de conteo de hasta 50 kHz para ensayo de medidores."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "model": "ISA AMI150",
+    "kind": "Amplificador de corriente",
+    "category": "Protecciones e interruptores",
+    "description": "En conjunto con la valija ISA DRTS permite aumentar la potencia y la corriente de las salidas, para ensayar relés electromecánicos de alto consumo o relés que requieren corrientes elevadas. También permite disponer de seis corrientes simultáneas, para ensayar protecciones diferenciales.",
+    "specs": [
+      {
+        "title": "Salidas de corriente",
+        "values": [
+          "3 × 50 A o 1 × 150 A."
+        ]
+      },
+      {
+        "title": "Modos de uso",
+        "values": [
+          "Refuerzo de potencia: reemplaza las salidas de corriente de la DRTS.",
+          "Seis corrientes: 3 de la DRTS y 3 del AMI150."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "model": "ISA T-100",
+    "kind": "Valija monofásica de protecciones",
+    "category": "Protecciones e interruptores",
+    "description": "Es una valija portátil monofásica de inyección secundaria de corriente y tensión para el ensayo y ajuste de relés de protección: sobrecorriente y subcorriente de fase y tierra, máxima y mínima tensión, relés térmicos, de potencia y temporizadores, además de la verificación de medidores de variables eléctricas. Su alta potencia de salida, de hasta 200 A y 1,2 kVA, permite ensayar relés electromecánicos de alto consumo. Sus prestaciones se amplían con el módulo D-100.",
+    "specs": [
+      {
+        "title": "Salida principal (CA)",
+        "values": [
+          "Corriente: hasta 50 A permanentes, 100 A durante 2 min y 200 A durante 30 s.",
+          "Tensión: hasta 250 V.",
+          "Potencia: 500 VA permanentes y 1200 VA durante 30 s."
+        ]
+      },
+      {
+        "title": "Salida principal (CC)",
+        "values": [
+          "Tensión: hasta 350 V (500 W permanentes)."
+        ]
+      },
+      {
+        "title": "Salidas auxiliares",
+        "values": [
+          "Segunda salida de tensión independiente: hasta 120 V CA (60 VA).",
+          "Tensión auxiliar DC: de 10 a 240 V (35 W)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "model": "ISA D-100",
+    "kind": "Valija de protección diferencial",
+    "category": "Protecciones e interruptores",
+    "description": "En conjunto con la valija ISA T-100 permite ensayar relés de protección diferencial de transformadores, generadores y motores, verificando sus umbrales y pendientes de actuación. Agrega dos salidas de corriente independientes y, conectada a la T-100, duplica la potencia de salida para ensayar relés de muy alto consumo, como protecciones de motores o de secuencia inversa.",
+    "specs": [
+      {
+        "title": "Salidas de corriente (CA)",
+        "values": [
+          "2 salidas independientes.",
+          "Corriente: hasta 50 A permanentes, 100 A durante 2 min y 200 A durante 30 s.",
+          "Potencia: 500 VA permanentes y 1200 VA durante 30 s."
+        ]
+      },
+      {
+        "title": "Modos de uso",
+        "values": [
+          "Ensayo de la curva característica de relés diferenciales.",
+          "Conectada a la T-100, duplica la potencia de salida."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "model": "SKF Baker EXP4000",
+    "kind": "Analizador dinámico de motores",
+    "category": "Motores y bobinados",
+    "description": "Es un analizador dinámico de motores que permite evaluar el estado de motores eléctricos en servicio y bajo carga, sin necesidad de detener el proceso. Analiza en conjunto la calidad de la energía de alimentación, el estado del motor y su carga, detectando desequilibrios y distorsión armónica de la tensión, barras de rotor rotas, sobrecargas y problemas mecánicos a través del torque, y estimando el rendimiento del motor y los posibles ahorros de energía. Permite además analizar motores alimentados por variadores de velocidad y realizar monitoreo continuo.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Tensión: hasta 1000 V CA y 500 V CC.",
+          "Corriente con pinzas: de 10 A a 3000 A."
+        ]
+      },
+      {
+        "title": "Análisis",
+        "values": [
+          "Calidad de energía: desequilibrio de tensión, armónicos y distorsión total.",
+          "Corriente: sobrecorriente y desequilibrio.",
+          "Espectros de tensión y corriente: condición de las barras del rotor.",
+          "Torque: ripple y espectro, para detectar problemas mecánicos y de carga.",
+          "Rendimiento, factor de servicio efectivo y punto de operación.",
+          "Registro de arranques: corriente, tensión y torque en función del tiempo.",
+          "Captura de transitorios, diagramas fasoriales y componentes simétricas.",
+          "Análisis de motores alimentados por variadores de velocidad."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "model": "Vanguard DigiTMR S2",
+    "kind": "Analizador de interruptores",
+    "category": "Protecciones e interruptores",
+    "description": "Es un analizador digital de interruptores para el ensayo de interruptores de potencia. Permite medir los tiempos de apertura y cierre de los contactos principales y de las resistencias de preinserción y, mediante un transductor de movimiento, el recorrido, la velocidad, el sobrerrecorrido y el rebote de los contactos, en todas las maniobras. Registra además la corriente de las bobinas de apertura y cierre, cuya forma de onda permite diagnosticar el estado del mecanismo.",
+    "specs": [
+      {
+        "title": "Medición de tiempos",
+        "values": [
+          "3 canales de contactos.",
+          "Ventana de registro: 1 s, 10 s o 20 s.",
+          "Detección de resistencias de preinserción: de 50 a 5000 Ω."
+        ]
+      },
+      {
+        "title": "Movimiento de contactos",
+        "values": [
+          "1 canal para transductor digital de movimiento, lineal o rotativo.",
+          "Recorrido, velocidad, sobrerrecorrido y rebote."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "model": "Vanguard ATRT-03B",
+    "kind": "Relaciómetro trifásico",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un medidor automático de relación de transformación trifásico para transformadores de potencia, de tensión y de corriente. Mide la relación de transformación, la corriente de excitación y el desfasaje de cada fase sin necesidad de cambiar las conexiones, detectando automáticamente el grupo de conexión del transformador.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Relación de transformación: de 0,8 a 15000.",
+          "Corriente de excitación: de 0 a 2 A.",
+          "Desfasaje: de 0 a 360°.",
+          "Tensiones de ensayo: 8 V, 40 V y 100 V CA."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Detección automática del grupo de conexión.",
+          "Ensayo trifásico sin cambio de conexiones.",
+          "Verificación de conexiones a baja tensión antes del ensayo.",
+          "Interfaz con PC para cargar planes de ensayo de transformadores específicos."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "model": "Vanguard Accu-Trans",
+    "kind": "Medidor de resistencia de bobinados",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un medidor de resistencia de bobinados para transformadores y motores mediante el método de 4 hilos. Inyecta una corriente continua regulada de 1 A y al finalizar descarga automáticamente la energía almacenada en el bobinado, protegiendo al operador y al equipo. Permite detectar conexiones flojas, contactos deteriorados en conmutadores de tomas y desequilibrios entre fases. También puede utilizarse para medir la resistencia de contactos de interruptores.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Corriente de ensayo: 1 A CC.",
+          "Rangos: 20 mΩ, 200 mΩ, 2 Ω y 20 Ω."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Medición a 4 hilos.",
+          "Descarga automática del bobinado al finalizar.",
+          "Indicadores de corriente estabilizada, falla y descarga en curso."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "model": "Vanguard AUTO-OHM",
+    "kind": "Medidor de resistencia de contactos",
+    "category": "Protecciones e interruptores",
+    "description": "Es un micro-óhmetro para la medición de resistencia de contactos de interruptores de potencia, uniones entre barras, conexiones entre barras, cables de potencia y cualquier otra resistencia de muy bajo valor. Inyecta una corriente continua regulada de 100 A mediante el método de 4 hilos.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Corriente de ensayo: 100 A CC.",
+          "Rango: de 1 a 19990 µΩ."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Medición a 4 hilos.",
+          "Rampa de subida de la corriente en 3 s.",
+          "Verificación de calibración con resistencia patrón interna."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "model": "MEGABRAS MPK-204e",
+    "kind": "Micro-ohmímetro",
+    "category": "Protecciones e interruptores",
+    "description": "Es un micro-óhmetro digital para la medición de resistencias de muy bajo valor mediante el método de 4 terminales, con corrientes de ensayo seleccionables de 1 mA a 200 A. Permite medir la resistencia de contactos de interruptores y seccionadores, uniones de barras, conexiones y bobinados, y otros elementos de muy baja resistencia.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Corrientes de ensayo: 1 mA, 10 mA, 100 mA, 1 A, 10 A y 200 A.",
+          "Rango: hasta 200 Ω.",
+          "Resolución: 0,1 µΩ."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Medición a 4 terminales.",
+          "Compensación automática de offset."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "model": "ELECTROM ITIGIII B15H",
+    "kind": "Surge tester",
+    "category": "Motores y bobinados",
+    "description": "Es un analizador de bobinados para el ensayo de motores, generadores y transformadores, que reúne en un solo equipo el ensayo de impulso (surge test), resistencia de aislación, índice de polarización y ensayo de tensión aplicada en CC. El surge test permite detectar fallas en la aislación entre espiras, entre bobinas y entre fases, que no se detectan midiendo la aislación respecto a tierra.",
+    "specs": [
+      {
+        "title": "Ensayo de impulso (surge test)",
+        "values": [
+          "Tensión máxima: 15 kV",
+          "Energía máxima por pulso: 11,3 J.",
+          "Comparación fase-fase, pulso a pulso y bobina a bobina."
+        ]
+      },
+      {
+        "title": "Ensayo de aislación y tensión aplicada CC",
+        "values": [
+          "Tensión máxima: 15 kV",
+          "Resistencia de aislación: hasta 30 TΩ.",
+          "Ensayos de PI, DAR, tensión escalonada y rampa.",
+          "Corriente de fuga: resolución de 10 pA."
+        ]
+      },
+      {
+        "title": "Resistencia de bobinados",
+        "values": [
+          "Medición a 4 hilos, con resolución de 1 mΩ."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "model": "CONIMED",
+    "kind": "Surge tester",
+    "category": "Motores y bobinados",
+    "description": "Es un generador de tensión impulsiva (surge tester) para el ensayo de la aislación entre espiras de máquinas rotativas. Descarga un capacitor cargado sobre el bobinado y registra la oscilación amortiguada resultante, que se compara entre las distintas fases o bobinas: un cortocircuito entre espiras, una baja aislación entre espiras o una diferencia en la cantidad de espiras modifican la forma de onda.",
+    "specs": [
+      {
+        "title": "Generador de impulso",
+        "values": [
+          "Tensión de ensayo: de 0,5 a 12 kV, ajustable.",
+          "Capacitor de descarga: 0,1 µF.",
+          "Energía almacenada: 7 J."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "Divisor resistivo incorporado para la medición de la onda.",
+          "Registro y superposición de oscilogramas con osciloscopio PicoScope y PC."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "model": "ODEN AT/3H",
+    "kind": "Valija de inyección primaria",
+    "category": "Ensayos primarios y transformadores",
+    "description": "Es un sistema portátil de inyección primaria de alta corriente para el ensayo de relés de protección, interruptores de baja y media tensión y transformadores de corriente. Permite verificar la actuación de protecciones inyectando corriente directamente en el circuito primario, medir tiempos de apertura de interruptores, y verificar la relación de transformación y la polaridad de TC. Se utiliza también en ensayos de calentamiento y en la verificación de la integridad de mallas de puesta a tierra.",
+    "specs": [
+      {
+        "title": "Salida de corriente",
+        "values": [
+          "Continua: 3800 A.",
+          "Durante 3 min: 7700 A.",
+          "Durante 1 s: 21,9 kA."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Amperímetro principal: hasta 30 kA.",
+          "Amperímetro secundario: hasta 20 A, para medir la corriente del secundario del TC.",
+          "Voltímetro: hasta 200 V.",
+          "Cálculo de Z, P, S, Q, cos φ, ángulo de fase y relación de transformación."
+        ]
+      },
+      {
+        "title": "Cronómetro",
+        "values": [
+          "Rango: de 0,001 s a 99 h 59 min, con precisión de ±(1 dígito + 0,01 %).",
+          "Detención por apertura del circuito principal o por entrada de contacto o de tensión (hasta 250 V CA)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "model": "Holaday HI3603/HI3604",
+    "kind": "Medidor de campos eléctricos y magnéticos",
+    "category": "Campos eléctricos y magnéticos",
+    "description": "Es un sistema de medición de campos eléctricos y magnéticos compuesto por dos módulos: el HI-3604, para campos de frecuencia industrial asociados a líneas de transmisión y distribución, subestaciones y equipos eléctricos, y el HI-3603, para emisiones de muy baja frecuencia (VLF). Ambos miden en verdadero valor eficaz, con registro de datos y salida de forma de onda para observar la señal medida, y cuentan con control remoto por fibra óptica, que permite tomar lecturas a distancia sin que la presencia del operador altere el campo medido. Permite verificar el cumplimiento de los límites de exposición.",
+    "specs": [
+      {
+        "title": "HI-3604 (frecuencia industrial)",
+        "values": [
+          "Rango de frecuencia: de 30 a 2000 Hz.",
+          "Campo magnético: de 0,1 mG a 20 G.",
+          "Campo eléctrico: de 1 V/m a 199 kV/m."
+        ]
+      },
+      {
+        "title": "HI-3603 (VLF)",
+        "values": [
+          "Rango de frecuencia: de 8 a 300 kHz.",
+          "Campo eléctrico: de 1 a 1999 V/m.",
+          "Campo magnético: de 1 a 1999 mA/m."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Registro de hasta 112 lecturas, autorrango y salida de forma de onda."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "model": "MPS Magnetic",
+    "kind": "Medidor de campo magnético DC",
+    "category": "Campos eléctricos y magnéticos",
+    "description": "Es un gaussímetro analógico portátil para la medición de campos magnéticos de corriente continua mediante una sonda de efecto Hall, apta para zonas de difícil acceso, con indicador de cero central que muestra directamente la polaridad del campo. Se utiliza para detectar magnetismo remanente en ejes, rodamientos, sellos, engranajes y acoplamientos de máquinas rotativas, que provoca su deterioro prematuro.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Campo DC: hasta ±10000 G (1 T), con sonda de efecto Hall.",
+          "8 escalas automáticas, de 3 a 10000, indicadas por LED."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Indicador analógico de cero central.",
+          "Calibración y ajuste de cero, con cámara de cero gauss.",
+          "Retención de escala."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "model": "Lutron EMF-828",
+    "kind": "Medidor de campo magnético AC",
+    "category": "Campos eléctricos y magnéticos",
+    "description": "Es un medidor portátil de campo magnético de baja frecuencia, de 30 a 300 Hz, para evaluar los campos generados por líneas eléctricas, tableros, transformadores, motores, entre otros.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Rango de frecuencia: de 30 a 300 Hz.",
+          "Rangos: 20, 200 y 2000 µT (200, 2000 y 20000 mG).",
+          "Resolución: 0,01 µT (0,1 mG).",
+          "Sonda de 3 ejes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "model": "Phenix BK130/36",
+    "kind": "Equipo de rigidez dieléctrica",
+    "category": "Aislación y cables",
+    "description": "Es un equipo de ensayo de rigidez dieléctrica en corriente alterna, de hasta 130 kV. Permite la verificación periódica de elementos de protección personal y de maniobra utilizados en trabajos eléctricos: guantes dieléctricos, pértigas, detectores de tensión, mantas, alfombras y cubiertas aislantes, entre otros, y el ensayo de brazos y canastos aislados de hidroelevadores. Permite también ensayar transformadores, cables, motores, generadores, celdas, ductos de barras y equipos de media tensión, como interruptores, seccionadores y aisladores.",
+    "specs": [
+      {
+        "title": "Salida de tensión CA",
+        "values": [
+          "Rango 1: hasta 36 kV, 180 mA.",
+          "Rango 2: hasta 130 kV, 50 mA.",
+          "Potencia: 6,5 kVA."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Tensión de salida: digital, en kV.",
+          "Corriente de fuga: rangos de 200 µA, 2 mA, 20 mA y 200 mA."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "model": "Hipotronics 880PL",
+    "kind": "Hi-Pot 80 kVcc",
+    "category": "Aislación y cables",
+    "description": "Es un equipo portátil de ensayo de tensión aplicada en corriente continua de hasta 80 kV, para ensayos de primera energización y de mantenimiento de cables y terminales, motores, generadores, transformadores, celdas y ductos de barras. Permite también ensayar elementos de protección personal, herramientas dieléctricas e hidroelevadores aislados. Al finalizar el ensayo descarga automáticamente el objeto ensayado y el propio equipo.",
+    "specs": [
+      {
+        "title": "Salida",
+        "values": [
+          "Tensión: de 0 a 80 kV CC, polaridad negativa.",
+          "Corriente: 5 mA durante 15 min.",
+          "Ripple: menor a 2,5 % a carga nominal."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Kilovoltímetro de 3 escalas y amperímetro de 4 escalas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "model": "Megger MIT1525",
+    "kind": "Megóhmetro",
+    "category": "Aislación y cables",
+    "description": "Es un megóhmetro de 15 kV para la medición de resistencia de aislación de cables, transformadores, motores, generadores, interruptores, entre otros. Además de la medición puntual, permite realizar ensayos de diagnóstico de la aislación (índice de polarización, absorción dieléctrica, tensión escalonada, descarga dieléctrica y rampa), que permiten detectar humedad, contaminación y envejecimiento del aislamiento.",
+    "specs": [
+      {
+        "title": "Tensión de ensayo",
+        "values": [
+          "Preseleccionadas: 1, 2,5, 5, 10 y 15 kV.",
+          "Ajustable por el usuario hasta 15 kV, en pasos de 25 V."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Resistencia: hasta 30 TΩ.",
+          "Capacidad: de 10 nF a 50 µF."
+        ]
+      },
+      {
+        "title": "Ensayos",
+        "values": [
+          "IR, IR(t), DAR, PI, tensión escalonada (SV), descarga dieléctrica (DD) y rampa."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "model": "Megger MIT1025",
+    "kind": "Megóhmetro",
+    "category": "Aislación y cables",
+    "description": "Es un megóhmetro de 10 kV para la medición de resistencia de aislación de motores, generadores, transformadores, cables y celdas de media tensión. Permite realizar ensayos de diagnóstico de la aislación (índice de polarización, absorción dieléctrica, tensión escalonada, descarga dieléctrica y rampa) para evaluar el estado del aislamiento y su evolución en el tiempo.",
+    "specs": [
+      {
+        "title": "Tensión de ensayo",
+        "values": [
+          "Preseleccionadas: 500 V, 1, 2,5, 5 y 10 kV.",
+          "Ajustable por el usuario hasta 10 kV, en pasos de 25 V."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Resistencia: hasta 20 TΩ.",
+          "Capacidad: de 10 nF a 25 µF."
+        ]
+      },
+      {
+        "title": "Ensayos",
+        "values": [
+          "IR, IR(t), DAR, PI, tensión escalonada (SV), descarga dieléctrica (DD) y rampa."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "model": "Hipotronics HV 10 kV",
+    "kind": "Megóhmetro",
+    "category": "Aislación y cables",
+    "description": "Es un megóhmetro analógico de hasta 10 kV CC, con tensión de ensayo ajustable, para la medición de resistencia de aislación de motores, transformadores, cables, tableros, interruptores, entre otros.",
+    "specs": [
+      {
+        "title": "Salida",
+        "values": [
+          "Tensión: de 0 a 10 kV CC, ajustable.",
+          "Corriente nominal: 5 mA."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "model": "Megger AVO BM25 5 kV",
+    "kind": "Megóhmetro",
+    "category": "Aislación y cables",
+    "description": "Es un megóhmetro de 5 kV para la medición de resistencia de aislación de generadores, motores, transformadores, cables, entre otros. Además de la medición puntual, realiza en forma automática los ensayos de índice de polarización, tensión escalonada y descarga dieléctrica, que permiten evaluar el estado del aislamiento.",
+    "specs": [
+      {
+        "title": "Tensión de ensayo",
+        "values": [
+          "Preseleccionadas: 500 V, 1, 2,5 y 5 kV.",
+          "Ajustable hasta 5 kV, en pasos de 25 V."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Resistencia: de 10 kΩ a 5 TΩ.",
+          "Corriente de fuga: desde 0,01 nA.",
+          "Capacidad: hasta 10 µF.",
+          "Corriente de cortocircuito: 2 mA."
+        ]
+      },
+      {
+        "title": "Ensayos",
+        "values": [
+          "IR, PI, tensión escalonada (SV) y descarga dieléctrica (DD)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "model": "AMPROBE AMB-45",
+    "kind": "Megóhmetro",
+    "category": "Aislación y cables",
+    "description": "Es un megóhmetro digital portátil de hasta 1000 V para la medición de resistencia de aislación en instalaciones y equipos de baja tensión, como motores, cables, tableros y transformadores. Incluye además medición de tensión CA/CC, resistencia y continuidad.",
+    "specs": [
+      {
+        "title": "Resistencia de aislación",
+        "values": [
+          "Tensiones de ensayo: 250 V, 500 V y 1000 V.",
+          "Rango: hasta 4000 MΩ."
+        ]
+      },
+      {
+        "title": "Otras mediciones",
+        "values": [
+          "Tensión CA/CC: hasta 600 V.",
+          "Resistencia: hasta 4000 Ω.",
+          "Continuidad, con alarma sonora por debajo de 40 Ω."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "model": "Biddle 230315",
+    "kind": "Hi-Pot 3 kVca",
+    "category": "Aislación y cables",
+    "description": "Es un equipo portátil de ensayo de rigidez dieléctrica en corriente alterna de hasta 3 kV, para verificar la aislación de equipos y componentes de baja tensión, como motores, cables, tableros, herramientas y artefactos eléctricos. Corta la tensión en menos de 50 ms ante una descarga o al superarse la corriente de fuga programada, con alarma visual y sonora.",
+    "specs": [
+      {
+        "title": "Salida",
+        "values": [
+          "Tensión: de 0 a 3 kV CA, ajustable.",
+          "Corriente máxima: 12,6 mA."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Precisión: ±2 % en tensión y ±5 % en corriente de fuga.",
+          "Disparo por corriente de fuga ajustable de 0,3 a 12 mA."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "model": "AMPERIS 500 V/25 A",
+    "kind": "Descargador de baterías",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un analizador-descargador de baterías para el ensayo de capacidad de bancos de baterías de cualquier tipo, hasta 500 V, 25 A y 12,5 kW. Controlado por microprocesador y con regulador IGBT de alta frecuencia, realiza una descarga controlada a corriente constante y finaliza automáticamente al alcanzar la tensión de corte o el tiempo máximo programados, registrando la corriente, la tensión y la capacidad descargada durante todo el ensayo.",
+    "specs": [
+      {
+        "title": "Descarga",
+        "values": [
+          "Tensión: hasta 500 V CC.",
+          "Corriente: hasta 25 A, constante y ajustable.",
+          "Potencia: hasta 12,5 kW."
+        ]
+      },
+      {
+        "title": "Programación",
+        "values": [
+          "Tensión de corte y tiempo máximo de ensayo.",
+          "Finalización automática del ensayo."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "Corriente, capacidad descargada (Ah), tiempo y tensión."
+        ]
+      },
+      {
+        "title": "Protecciones",
+        "values": [
+          "Protección térmica, contra inversión de polaridad y arranque suave."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "model": "OHMMICA BDA-4-V25-A63",
+    "kind": "Banco de resistencias",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un banco de resistencias para el ensayo de capacidad de bancos de baterías mediante descarga a corriente constante, de hasta 20 kW. Sus múltiples configuraciones de conexión permiten cubrir un amplio rango de tensiones de trabajo y corrientes de descarga, con una resolución de ajuste menor a 1 A. Complementa al descargador AMPERIS en ensayos que requieren mayor potencia de descarga.",
+    "specs": [
+      {
+        "title": "Descarga",
+        "values": [
+          "Potencia: hasta 20 kW.",
+          "Tensión máxima de operación: 300 V CC."
+        ]
+      },
+      {
+        "title": "Configuración",
+        "values": [
+          "64 combinaciones de resistencias.",
+          "Resolución de corriente menor a 1 A, según la configuración y la tensión de trabajo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "model": "OHMMICA 6 Pasos 26315W/250V",
+    "kind": "Banco de resistencias",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un banco de carga resistivo transportable para el ensayo de descarga de bancos de baterías estacionarias, compuesto por resistores blindados de acero inoxidable con ventilación forzada. Cuenta con seis pasos de carga que se conectan en forma independiente y que pueden interconectarse en serie o en paralelo, lo que permite adaptar la corriente de descarga a la tensión y la capacidad del banco ensayado. Complementa al descargador electrónico en bancos de mayor capacidad, donde se requieren corrientes de descarga elevadas.",
+    "specs": [
+      {
+        "title": "Carga",
+        "values": [
+          "Potencia total: 26,3 kW a 250 V.",
+          "6 pasos de carga de 14,25 Ω (4,4 kW a 250 V cada uno).",
+          "Corriente máxima: 105 A a 250 V.",
+          "Conexión serie o paralelo de los pasos mediante planchuelas de cobre."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "model": "Anton Paar DMA 35 Basic",
+    "kind": "Densímetro digital",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un densímetro digital portátil para la medición de densidad y concentración de líquidos. Se utiliza principalmente para evaluar el estado del electrolito de baterías estacionarias, permitiendo detectar celdas defectuosas o desbalanceadas respecto del resto del banco, sulfatación, electrolito diluido o contaminado, y estratificación del ácido. Mide además la temperatura de cada muestra, lo que permite comparar las celdas entre sí con mayor precisión.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Densidad: de 0 a 3 g/cm³.",
+          "Precisión: 0,001 g/cm³.",
+          "Repetibilidad: 0,0005 g/cm³.",
+          "Temperatura de la muestra: de 0 a 40 °C, con precisión de 0,2 °C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "model": "Megger BITE 3",
+    "kind": "Medidor de impedancia de baterías",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un analizador de baterías que permite evaluar el estado de bancos de baterías estacionarias en servicio, sin necesidad de desconectarlos ni descargarlos. Mide la impedancia interna de cada celda, la tensión, la corriente de ripple y la resistencia de las conexiones entre celdas, lo que permite detectar celdas deterioradas y conexiones flojas o sulfatadas.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Tensión de celda: hasta 15 V CC, con precisión de ±1 %.",
+          "Resistencia de las conexiones entre celdas.",
+          "Corriente de flote y de ripple: de 0,5 a 99,9 A, con pinza."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "model": "Biddle MBITE",
+    "kind": "Medidor de impedancia de baterías",
+    "category": "Baterías y bancos de carga",
+    "description": "Es un analizador de baterías que mide la impedancia interna, la tensión de cada celda y la resistencia de las conexiones entre celdas, con el banco en servicio y sin necesidad de descargarlo. Permite detectar celdas deterioradas, sulfatación, corrosión de bornes y conexiones flojas.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Impedancia de celda: de 0 a 100 mΩ.",
+          "Tensión de celda: hasta 25 V CC.",
+          "Resistencia de las conexiones entre celdas.",
+          "Tiempo por celda: menos de 30 s."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "model": "HIOKI PQ3100",
+    "kind": "Analizador de calidad de energía",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un analizador de calidad de energía trifásico, según IEC 61000-4-30 Clase S, para el registro y análisis de redes eléctricas e instalaciones industriales. Registra simultáneamente tensión, corriente, potencia, energía, armónicos y flicker, y detecta eventos como huecos, sobretensiones, interrupciones, transitorios y corrientes de arranque. Permite realizar registros de larga duración para el diagnóstico de problemas de calidad de energía, estudios de carga y verificación de consumos.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "4 canales de tensión y 4 de corriente.",
+          "Tensión: hasta 1000 V CA/CC, con precisión de ±0,2 %.",
+          "Transitorios: hasta 2200 V pico, muestreados a 200 kHz.",
+          "Armónicos e interarmónicos: hasta el orden 50.",
+          "Flicker, desequilibrio, THD, factor K y factor de potencia."
+        ]
+      },
+      {
+        "title": "Sensores de corriente",
+        "values": [
+          "4 lazos flexibles CT7045: hasta 6000 A, diámetro de 180 mm.",
+          "3 pinzas CT7126: hasta 60 A, diámetro de 15 mm."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "Duración: hasta 1 año en tarjeta SD.",
+          "Captura de forma de onda ante eventos: 1 s antes y 10 s después."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "model": "Dranetz Power Guide 440S",
+    "kind": "Analizador de calidad de energía",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un analizador de calidad de energía trifásico para el registro y análisis de redes eléctricas e instalaciones industriales. Mide en simultáneo tensión, corriente, potencia, energía, demanda, armónicos, interarmónicos y flicker, y captura eventos como huecos, sobretensiones, interrupciones y transitorios, con análisis ciclo a ciclo. Genera además informes estadísticos de calidad del suministro y permite la descarga de datos y el control remoto desde una PC.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "4 canales de tensión y 4 de corriente, diferenciales.",
+          "Tensión: de 10 a 600 V, con precisión de ±0,1 % del valor ± 0,05 % de la escala.",
+          "Muestreo: 256 muestras por ciclo y por canal.",
+          "Armónicos e interarmónicos: hasta el orden 63, según IEC 61000-4-7.",
+          "Flicker según IEC 61000-4-15 (Pst y Plt), desequilibrio, factor de cresta y factor K."
+        ]
+      },
+      {
+        "title": "Eventos",
+        "values": [
+          "Huecos, sobretensiones, interrupciones y transitorios, clasificados según IEEE 1159."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "model": "HIOKI 8842",
+    "kind": "Registrador de formas de onda",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un registrador osciloscópico multicanal para la captura y análisis de señales y fenómenos transitorios. Permite registrar en simultáneo tensiones, corrientes y señales lógicas, por ejemplo durante el arranque de motores, la operación de interruptores y protecciones, o ante perturbaciones en la red, con disparo por nivel, ventana, hueco de tensión o patrón lógico.",
+    "specs": [
+      {
+        "title": "Adquisición",
+        "values": [
+          "Hasta 16 canales analógicos aislados + 16 canales lógicos.",
+          "Muestreo: hasta 1 MS/s, simultáneo en todos los canales."
+        ]
+      },
+      {
+        "title": "Funciones de registro",
+        "values": [
+          "Forma de onda, registrador continuo, RMS y análisis FFT.",
+          "Disparo por nivel, ventana, caída de tensión, período, valor eficaz o patrón lógico.",
+          "Pantalla de 10,4\" e impresora incorporada."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "model": "CPM ACE2000",
+    "kind": "Registrador de calidad de energía",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un analizador-registrador de calidad de energía trifásico, homologado por el ENRE, con 4 canales de tensión y 4 de corriente aislados, que funciona en simultáneo como vatímetro, analizador de armónicos, analizador de transitorios y medidor de flicker. Permite realizar registros de larga duración para estudios de calidad de energía, armónicos, demanda y curvas de carga. Además, captura automáticamente las perturbaciones de la red, como huecos, sobretensiones y transitorios, a partir de condiciones de disparo programables.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "8 canales: 4 de tensión y 4 de corriente.",
+          "Tensión: hasta 600 V en conexión directa.",
+          "Muestreo: hasta 12,5 kHz.",
+          "Armónicos: hasta el orden 50, con módulo y ángulo.",
+          "Flicker según IEC 868 (Pst y Plt)."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "Intervalo de registro: de 20 ms a 1 h.",
+          "Hasta 16 disparos y alarmas configurables.",
+          "Almacenamiento en disco interno."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "model": "LEM Unilap Geo X",
+    "kind": "Telurímetro",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un telurímetro digital para la medición de resistencia de puesta a tierra, mediante los métodos de 3 y 4 polos, y de resistividad del suelo por el método de Wenner. Permite medir la resistencia de jabalinas individuales en sistemas de puesta a tierra interconectados, como mallas de subestaciones y torres de líneas, sin necesidad de desconectarlas.",
+    "specs": [
+      {
+        "title": "Resistencia de puesta a tierra",
+        "values": [
+          "Métodos de 3 y 4 polos: de 0,02 Ω a 300 kΩ.",
+          "Precisión: ±(2 % + 2 dígitos).",
+          "Tensión de medición: 20 V o 48 V CA.",
+          "Frecuencia: 94, 105, 111 o 128 Hz, o selección automática (AFC)."
+        ]
+      },
+      {
+        "title": "Medición selectiva",
+        "values": [
+          "Jabalinas individuales en sistemas interconectados: de 0,02 Ω a 30 kΩ."
+        ]
+      },
+      {
+        "title": "Otras mediciones",
+        "values": [
+          "Resistividad del suelo (método de Wenner).",
+          "Resistencia de baja impedancia con 250 mA.",
+          "Tensión y frecuencia de interferencia: hasta 50 V."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "model": "Metrel MI 3102 BT",
+    "kind": "Medidor multifunción de instalaciones",
+    "category": "Calidad de energía e instalaciones",
+    "description": "Es un instrumento multifunción para la verificación de seguridad de instalaciones eléctricas de baja tensión. Reúne en un solo equipo las mediciones necesarias para la puesta en servicio y el mantenimiento de instalaciones: resistencia de aislación, continuidad de conductores de protección, ensayo de interruptores diferenciales, impedancia de lazo y de línea con cálculo de la corriente de cortocircuito presunta, resistencia de puesta a tierra, resistividad del terreno, corrientes de fuga, potencia, armónicos y secuencia de fases.",
+    "specs": [
+      {
+        "title": "Resistencia de aislación",
+        "values": [
+          "Rango: hasta 999 MΩ."
+        ]
+      },
+      {
+        "title": "Continuidad",
+        "values": [
+          "Corriente de ensayo: 200 mA, con inversión de polaridad.",
+          "Ensayo a 7 mA sin disparo de interruptores diferenciales."
+        ]
+      },
+      {
+        "title": "Interruptores diferenciales",
+        "values": [
+          "Tipos AC, A, F, B y B+, generales y selectivos.",
+          "Corrientes nominales: de 10 a 1000 mA.",
+          "Tiempo y corriente de disparo, tensión de contacto y autotest."
+        ]
+      },
+      {
+        "title": "Impedancia de lazo y de línea",
+        "values": [
+          "Corriente de cortocircuito presunta: hasta 24,4 kA."
+        ]
+      },
+      {
+        "title": "Otras mediciones",
+        "values": [
+          "Resistencia de puesta a tierra (métodos de 3 hilos y de 2 pinzas) y resistividad del terreno.",
+          "Ensayo de monitores de aislamiento (IMD) y corriente de fuga en verdadero valor eficaz.",
+          "Secuencia de fases, tensión y frecuencia."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "model": "GW Instek 6002",
+    "kind": "Medidor LCR",
+    "category": "Medición y laboratorio",
+    "description": "Es un medidor LCR de precisión para la medición de inductancia, capacidad, resistencia e impedancia en corriente alterna, con frecuencias de ensayo de 10 Hz a 2 kHz. Se utiliza para el diagnóstico de bobinados de motores y transformadores, comparando la inductancia entre fases para detectar desequilibrios, espiras en cortocircuito o problemas en el rotor, así como para la verificación de capacitores, bobinas y otros componentes.",
+    "specs": [
+      {
+        "title": "Señal de ensayo",
+        "values": [
+          "Frecuencia: de 10 Hz a 2 kHz.",
+          "Tensión: de 10 mV a 2 V; corriente: de 100 µA a 20 mA."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Inductancia: hasta 9999 H.",
+          "Capacidad: hasta 9999 mF.",
+          "Resistencia e impedancia: hasta 99,9 MΩ.",
+          "Factor de disipación (D), factor de calidad (Q) y ángulo de fase.",
+          "Resistencia en corriente continua (DCR): de 0,1 Ω a 312 kΩ",
+          "Circuito equivalente serie o paralelo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "model": "UNI-T UT622C",
+    "kind": "Medidor LCR",
+    "category": "Medición y laboratorio",
+    "description": "Es un medidor LCR portátil para la medición de inductancia, capacidad, resistencia e impedancia en corriente alterna, con frecuencias de ensayo de 100 Hz a 100 kHz. Permite el diagnóstico de bobinados de motores y transformadores en campo, comparando la inductancia y la impedancia entre fases para detectar desequilibrios y espiras en cortocircuito, así como para la verificación de capacitores y componentes.",
+    "specs": [
+      {
+        "title": "Señal de ensayo",
+        "values": [
+          "Frecuencias: 100 Hz, 120 Hz, 1 kHz, 10 kHz y 100 kHz.",
+          "Tensión: 0,1 V, 0,3 V o 1 V."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Inductancia: hasta 9999,9 H.",
+          "Capacidad: hasta 99,999 mF.",
+          "Resistencia e impedancia: hasta 99,999 MΩ.",
+          "Parámetros secundarios: D, Q, ESR, X y ángulo de fase.",
+          "Circuito equivalente serie o paralelo."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "model": "UNI-T UT612",
+    "kind": "Medidor LCR",
+    "category": "Medición y laboratorio",
+    "description": "Es un medidor LCR portátil para la medición de inductancia, capacidad, resistencia e impedancia en corriente alterna, con frecuencias de ensayo de 100 Hz a 100 kHz, y de resistencia en corriente continua. Se utiliza para la verificación de bobinas, capacitores y componentes, y para la comparación de inductancia entre fases de bobinados de motores y transformadores.",
+    "specs": [
+      {
+        "title": "Señal de ensayo",
+        "values": [
+          "Frecuencias: 100 Hz, 120 Hz, 1 kHz, 10 kHz y 100 kHz.",
+          "Tensión: 0,6 V."
+        ]
+      },
+      {
+        "title": "Medición",
+        "values": [
+          "Inductancia: de 20 mH a 2000 H.",
+          "Capacidad: de 200 pF a 20 mF.",
+          "Resistencia: de 20 Ω a 200 MΩ.",
+          "Resistencia en CC (DCR).",
+          "D, Q, ángulo de fase y ESR."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "model": "Fluke 190-204 Serie III",
+    "kind": "Osciloscopio",
+    "category": "Medición y laboratorio",
+    "description": "Es un osciloscopio portátil de 4 canales y 200 MHz para el diagnóstico de sistemas eléctricos industriales. Permite analizar formas de onda en cargadores de baterías, variadores de velocidad, motores, fuentes, circuitos de control, entre otros.",
+    "specs": [
+      {
+        "title": "Osciloscopio",
+        "values": [
+          "4 canales de 200 MHz.",
+          "Muestreo: hasta 2,5 GS/s (1,25 GS/s con los 4 canales).",
+          "Connect-and-View: ajuste automático de escala, base de tiempo y disparo."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "TrendPlot: registro de hasta 4 mediciones en el tiempo, con fecha y hora.",
+          "ScopeRecord: registro continuo de formas de onda.",
+          "Memoria de las últimas 100 pantallas."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "model": "Picoscope 3203D/3204",
+    "kind": "Osciloscopio",
+    "category": "Medición y laboratorio",
+    "description": "Es un osciloscopio para PC de 2 canales y 50 MHz, de tamaño compacto y alimentado por USB, que se controla desde una computadora con el software PicoScope. Se utiliza para registrar y analizar señales de ensayos dieléctricos, como los pulsos de descargas parciales obtenidos a través de un capacitor de acoplamiento y la respuesta oscilatoria de bobinados en el ensayo de impulso (surge test), así como señales de circuitos electrónicos y de control. Permite capturar eventos rápidos, e incluye funciones avanzadas como analizador de espectro, generador de señales y mediciones automáticas.",
+    "specs": [
+      {
+        "title": "Osciloscopio",
+        "values": [
+          "2 canales analógicos de 50 MHz.",
+          "Muestreo: 1 GS/s en tiempo real.",
+          "Memoria: 64 MS.",
+          "Resolución: 8 bits (hasta 12 bits por software).",
+          "Rangos de entrada: de ±20 mV a ±20 V."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "model": "Fluke 105B",
+    "kind": "Osciloscopio",
+    "category": "Medición y laboratorio",
+    "description": "Es un osciloscopio portátil de 2 canales y 100 MHz con multímetro digital incorporado, para el diagnóstico de sistemas eléctricos e industriales. Permite analizar formas de onda estacionarias o transitorias en cargadores de baterías, fuentes, accionamientos y circuitos de control, medir tensión, corriente, potencia, frecuencia, continuidad y diodos.",
+    "specs": [
+      {
+        "title": "Osciloscopio",
+        "values": [
+          "2 canales de 100 MHz.",
+          "Muestreo: 25 MS/s",
+          "Base de tiempo: de 5 ns/div a 1 s/div.",
+          "Sensibilidad: de 1 mV/div a 100 V/div.",
+          "Captura de transitorios de hasta 40 ns.",
+          "Ajuste automático continuo de escala y disparo."
+        ]
+      },
+      {
+        "title": "Multímetro",
+        "values": [
+          "Tensión RMS, con ancho de banda de 5 MHz.",
+          "Frecuencia, continuidad y diodos."
+        ]
+      },
+      {
+        "title": "Registro",
+        "values": [
+          "TrendPlot: registro de mínimos y máximos en el tiempo.",
+          "ScopeRecord: registro continuo de formas de onda."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "model": "Ultraprobe 9000",
+    "kind": "Detector de ultrasonido",
+    "category": "Termografía y ultrasonido",
+    "description": "Es un detector de ultrasonido para la inspección predictiva de instalaciones eléctricas y equipos industriales. Permite detectar descargas parciales, efecto corona y tracking en celdas, tableros, aisladores y transformadores, incluso con los equipos cerrados y en servicio, escaneando juntas y rejillas de ventilación sin necesidad de abrirlos.",
+    "specs": [
+      {
+        "title": "Detección",
+        "values": [
+          "Rango de frecuencia: de 20 a 100 kHz.",
+          "Conversión del ultrasonido a sonido audible, con auriculares."
+        ]
+      },
+      {
+        "title": "Módulos",
+        "values": [
+          "Módulo de escaneo Trisonic, para ultrasonido transmitido por el aire.",
+          "Módulo de contacto tipo estetoscopio."
+        ]
+      },
+      {
+        "title": "Registro y análisis",
+        "values": [
+          "Lectura en dB y frecuencia.",
+          "Memoria para 400 registros y descarga por USB.",
+          "Grabación de sonidos para análisis espectral con el software Spectralyzer."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "model": "Fluke Ti32",
+    "kind": "Cámara termográfica",
+    "category": "Termografía y ultrasonido",
+    "description": "Es una cámara termográfica para la inspección de instalaciones eléctricas y equipos industriales, que permite detectar puntos calientes en conexiones, tableros, celdas, plaquetas electrónicas, transformadores, motores y rodamientos, sin contacto y con los equipos en servicio. Permite identificar conectores mal ajustados, cables o componentes sobrecargados o fallados e insuficiente presión de contactos. Su tecnología IR-Fusion combina la imagen térmica con la imagen visible, lo que facilita ubicar con precisión el componente con falla.",
+    "specs": [
+      {
+        "title": "Imagen térmica",
+        "values": [
+          "Resolución: 320 × 240 píxeles.",
+          "Sensibilidad térmica: ≤ 0,045 °C.",
+          "Rango de temperatura: de -20 a +600 °C.",
+          "Precisión: ±2 °C o ±2 %.",
+          "Campo de visión: 23° × 17°, con enfoque mínimo de 15 cm."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "IR-Fusion: fusión de la imagen térmica con una imagen visible de 2 MP.",
+          "Corrección de emisividad, con tabla de materiales.",
+          "Notas de voz de hasta 60 s por imagen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "model": "Fluke 80T-IR",
+    "kind": "Sonda de temperatura infrarroja",
+    "category": "Termografía y ultrasonido",
+    "description": "Es una sonda de temperatura infrarroja que se conecta a un multímetro digital, convirtiéndolo en un termómetro sin contacto. Permite medir la temperatura de conexiones, tableros, motores y otros componentes en servicio, a distancia segura, utilizando el multímetro de uso habitual.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Rango: de -18 a 260 °C.",
+          "Precisión: ±3 °C o ±3 % de la lectura.",
+          "Relación distancia/ancho del punto de medición: 4:1",
+          "Salida: 1 mV por °C o °F, a la entrada de mV CC del multímetro."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "model": "UNI-T UT306A",
+    "kind": "Termómetro infrarrojo",
+    "category": "Termografía y ultrasonido",
+    "description": "Es un termómetro infrarrojo portátil para la medición de temperatura sin contacto. Permite verificar rápidamente la temperatura de conexiones, tableros, motores, rodamientos y otros componentes en servicio, a distancia segura. Cuenta con puntero láser para identificar el punto de medición y registro de valores máximo, mínimo y promedio.",
+    "specs": [
+      {
+        "title": "Medición",
+        "values": [
+          "Rango: de -35 a 300 °C.",
+          "Precisión: ±2 °C o ±2 % de la lectura.",
+          "Relación distancia/ancho del punto de medición: 6:1.",
+          "Tiempo de respuesta: 250 ms."
+        ]
+      },
+      {
+        "title": "Funciones",
+        "values": [
+          "Puntero láser.",
+          "Valores máximo, mínimo y promedio; retención de lectura."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "model": "Brunelle Modelo 42",
+    "kind": "Resistencia regulable",
+    "category": "Medición y laboratorio",
+    "description": "Es una resistencia regulable de precisión de seis décadas, que permite ajustar manualmente un valor de resistencia conocido entre sus bornes. Se utiliza principalmente para simular sensores de temperatura RTD en la verificación de relés de protección y monitores de temperatura, comprobando las lecturas de temperatura y los umbrales de alarma y disparo. También puede utilizarse como resistencia patrón en circuitos de CC y CA.",
+    "specs": [
+      {
+        "title": "Resistencia",
+        "values": [
+          "6 décadas: ×0,1, ×1, ×10, ×100, ×1000 y ×10000 Ω.",
+          "Resolución: 0,1 Ω.",
+          "Precisión: ±(0,1 % de la lectura + 0,005 Ω).",
+          "Potencia nominal: 0,25 W.",
+          "Frecuencia: de CC a 10 kHz (variación menor a 0,1 %).",
+          "Inductancia residual: menor a 2 µH."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "model": "LEM Unigor",
+    "kind": "Multímetro",
+    "category": "Medición y laboratorio",
+    "description": "Es un multímetro digital de precisión de 5½ dígitos (310.000 cuentas), con medición en verdadero valor eficaz, para trabajos de laboratorio, calibración y servicio en campo. Su alta resolución y exactitud permiten utilizarlo como instrumento de referencia para la verificación de otros equipos de medición, y su triple display muestra en simultáneo el valor medido junto con otros dos valores, como el mínimo y el máximo. Además de tensión, corriente, resistencia, capacidad, frecuencia y temperatura, mide potencia y energía, y registra perturbaciones de la red en su memoria interna.",
+    "specs": [
+      {
+        "title": "Precisión",
+        "values": [
+          "Tensión CC: ±(0,02 % de la lectura + 0,005 % del rango + 5 digitos).",
+          "Tensión CA: ±(0,2 % de la lectura + 30 dígitos).",
+          "Corriente CC: ±(0,05 % de la lectura + 0,01 % del rango + 5 digitos).",
+          "Corriente CA: ±(0,5 % de la lectura + 30 dígitos).",
+          "Resistencia: ±(0,05 % de la lectura + 0,01 % del rango + 5 digitos).",
+          "Frecuencia: ±(0,05 % de la lectura + 1 dígito)."
+        ]
+      },
+      {
+        "title": "Resolución mínima",
+        "values": [
+          "1 µV en tensión, 1 nA en corriente y 1 mΩ en resistencia."
+        ]
+      },
+      {
+        "title": "Rangos",
+        "values": [
+          "Tensión: hasta 1000 V; corriente: hasta 10 A; resistencia: hasta 30 MΩ."
+        ]
+      },
+      {
+        "title": "Otras funciones",
+        "values": [
+          "Capacidad, temperatura, potencia, energía y registro de perturbaciones de red."
+        ]
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "model": "Accesorios y otros equipos",
+    "kind": "",
+    "category": "Medición y laboratorio",
+    "description": "Conjunto de accesorios e instrumentos complementarios que amplían las capacidades de medición de los equipos principales y permiten adaptarlos a cada ensayo: pinzas y lazos de corriente para distintos rangos, transformadores de medición y adaptadores de tensión, fuentes y generadores de señal, e instrumentos portátiles para verificaciones de rutina en campo.",
+    "specs": [
+      {
+        "title": "Sensores de corriente",
+        "values": [
+          "Pinzas de CA y CC: Fluke 80i-110s, 80i-1000s, i1010 y 1410; Kyoritsu Kew 2500 y 8101; Prova CM03 y CM11; Dranetz 2501/2510; AEMC MN103/MN114; YF-8020; Baker.",
+          "Pinzas Technic M2U de 1 a 1000 A.",
+          "Lazos flexibles LEM de hasta 3000 A."
+        ]
+      },
+      {
+        "title": "Transformadores y adaptadores",
+        "values": [
+          "Transformador de corriente 500/5 A, 1000 VA.",
+          "Transformadores de tensión 33/0,11 kV y 13,2/0,11 kV.",
+          "Caja de transformadores adaptadores 690/110 V y 380/10 V.",
+          "Transformador variable de 0 a 250 V.",
+          "Punta de tensión Fluke 80K-40, hasta 40 kV."
+        ]
+      },
+      {
+        "title": "Instrumentos",
+        "values": [
+          "Osciloscopio Pintek PS-405 (40 MHz).",
+          "Generador de funciones Siglent SDG1032X.",
+          "Multímetros Fluke 73III, Amprobe AM140 y Hewlett Packard.",
+          "Secuencímetro SEW ST860.",
+          "Detectores de tensión TIF-100."
+        ]
+      },
+      {
+        "title": "Otros",
+        "values": [
+          "Generador eléctrico Kipor IG-2000.",
+          "Convertidores RS485/232."
+        ]
+      }
+    ]
+  }
+]

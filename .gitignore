@@ -3,3 +3,7 @@ node_modules/
 out/
 *.tsbuildinfo
 *.log
+
+# Local client originals. Only the curated catalog and optimized photos ship.
+/public/Fotos/
+/public/*.xlsx
